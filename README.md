@@ -15,13 +15,18 @@ A bilingual (English / Albanian) recipe discovery and cooking companion built wi
 - Navigate through a responsive and user-friendly interface
 
 ## Built With
-- HTML, CSS and Vanilla JavaScript (ES modules)
+- HTML, CSS, JavaScript and TypeScript, bundled with [Vite](https://vite.dev)
+- React for the grocery list page
 - `localStorage` for favorites, collections, the grocery list and language choice
 - [Lucide](https://lucide.dev) icons
 
 ## Getting Started
-The project uses JavaScript modules, so it needs to run on a local server (opening `index.html` directly won't work).
-
 1. Clone the repository
-2. Open the folder in VS Code
-3. Start it with the **Live Server** extension (or any local server)
+2. Install the dependencies: `npm install`
+3. Start the dev server: `npm run dev`
+4. Open the link it prints (usually http://localhost:5173)
+
+Other commands:
+- `npm run build` builds the site into `dist/`
+- `npm run preview` previews that build
+- `npm run typecheck` checks the TypeScript
