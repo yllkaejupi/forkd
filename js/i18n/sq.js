@@ -14,6 +14,9 @@ export const sq = {
     common: {
         backToDiscover: "Kthehu te Zbulo",
         backToCollections: "Kthehu te koleksionet",
+        backToAllRecipes: "Kthehu te të gjitha recetat",
+        backToCollection: "Kthehu te koleksioni",
+        backToGroceryList: "Kthehu te lista e blerjeve",
         cancel: "Anulo",
         close: "Mbyll",
         minutes: "{count} min",

@@ -11,7 +11,7 @@ const LANGUAGE_KEY = 'forkd-language';
 // Our own event name. The "forkd:" prefix avoids clashing with the
 // browser's built-in "languagechange" event (which is about the
 // browser's language, not ours).
-const LANGUAGE_EVENT = 'forkd:languagechange';
+export const LANGUAGE_EVENT = 'forkd:languagechange';
 
 export function getCurrentLanguage() {
     return localStorage.getItem(LANGUAGE_KEY) || 'en';

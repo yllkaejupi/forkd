@@ -1,6 +1,6 @@
-import { recipes } from './data/recipes.js';
-import { seasons, getCurrentSeason } from './data/seasons.js';
-import { getFavorites, getCollections, createCollection } from './storage.js';
+import { recipes } from './data/recipes.ts';
+import { seasons, getCurrentSeason } from './data/seasons.ts';
+import { getFavorites, getCollections, createCollection } from './storage.ts';
 import { onPageRestore, renderRecipeCard, initFavoriteButtons, syncFavoriteButtons, initMobileNav, escapeHTML } from './ui.js';
 import { initLanguage, onLanguageChange, t } from './i18n/language.js';
 
