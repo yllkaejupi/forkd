@@ -14,6 +14,9 @@ export const en = {
     common: {
         backToDiscover: "Back to Discover",
         backToCollections: "Back to Collections",
+        backToAllRecipes: "Back to All Recipes",
+        backToCollection: "Back to Collection",
+        backToGroceryList: "Back to Grocery List",
         cancel: "Cancel",
         close: "Close",
         minutes: "{count} min",
