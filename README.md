@@ -1,5 +1,5 @@
 # forkd
-A bilingual (English / Albanian) recipe discovery and cooking companion built with HTML, CSS, and Vanilla JavaScript.
+A bilingual (English / Albanian) recipe discovery and cooking companion built with HTML, CSS, TypeScript and React.
 
 ## Features
 - Browse and discover recipes across different categories
