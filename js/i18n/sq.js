@@ -91,25 +91,29 @@ export const sq = {
             title: "Pak shije dimri.",
             description: "Gjella të ziera ngadalë, tava të ngrohta dhe ushqime që të ngrohin në ditët më të ftohta të vitit.",
             imageAlt: "Një gatim i ngrohtë dimri",
-            recipesTitle: "Receta dimri"
+            recipesTitle: "Receta dimri",
+            backLink: "Kthehu te recetat e dimrit"
         },
         spring: {
             title: "Pak shije pranvere.",
             description: "Zarzavate të freskëta, limon dhe perimet e para të buta të vitit, të lehta dhe plot jetë.",
             imageAlt: "Një gatim i freskët pranvere",
-            recipesTitle: "Receta pranvere"
+            recipesTitle: "Receta pranvere",
+            backLink: "Kthehu te recetat e pranverës"
         },
         summer: {
             title: "Pak shije vere.",
             description: "Sallata të freskëta, sanduiçe të lehta dhe ëmbëlsira të ngrira për ditët e gjata me diell.",
             imageAlt: "Një gatim i freskët vere",
-            recipesTitle: "Receta vere"
+            recipesTitle: "Receta vere",
+            backLink: "Kthehu te recetat e verës"
         },
         autumn: {
             title: "Pak shije vjeshte.",
             description: "Shije të pasura, gatime plot ngrohtësi dhe më të mirat e stinës. Zbulo receta që i bëjnë këto ditë pak më të shijshme.",
             imageAlt: "Supë e ngrohtë me kungull dhe erëza të freskëta",
-            recipesTitle: "Receta vjeshte"
+            recipesTitle: "Receta vjeshte",
+            backLink: "Kthehu te recetat e vjeshtës"
         }
     },
 
