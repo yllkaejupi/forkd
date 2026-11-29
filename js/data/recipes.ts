@@ -3,7 +3,9 @@
 // Units are keys ("g", "tbsp", "piece", "clove"...) that get translated
 // and pluralized by formatAmount() in ui.js.
 
-export const recipes = [
+import type { Recipe } from '../types.ts';
+
+export const recipes: Recipe[] = [
     {
         id: 1,
         title: { en: "Bolognese Pasta", sq: "Pasta Bolognese" },

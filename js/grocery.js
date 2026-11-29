@@ -1,5 +1,5 @@
-import { recipes } from './data/recipes.js';
-import { getGroceryList, saveGroceryList } from './storage.js';
+import { recipes } from './data/recipes.ts';
+import { getGroceryList, saveGroceryList } from './storage.ts';
 import { onPageRestore, initMobileNav, escapeHTML, formatAmount } from './ui.js';
 import { initLanguage, onLanguageChange, t, localize } from './i18n/language.js';
 

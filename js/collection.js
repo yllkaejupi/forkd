@@ -1,5 +1,5 @@
-import { recipes } from './data/recipes.js';
-import { getCollections, getFavorites, toggleFavorite, removeRecipeFromCollection, renameCollection, deleteCollection } from './storage.js';
+import { recipes } from './data/recipes.ts';
+import { getCollections, getFavorites, toggleFavorite, removeRecipeFromCollection, renameCollection, deleteCollection } from './storage.ts';
 import { renderRecipeCard, initMobileNav, onPageRestore } from './ui.js';
 import { initLanguage, onLanguageChange, t } from './i18n/language.js';
 

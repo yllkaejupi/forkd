@@ -1,4 +1,4 @@
-import { getFavorites, toggleFavorite } from './storage.js';
+import { getFavorites, toggleFavorite } from './storage.ts';
 import { t, localize, getCurrentLanguage } from './i18n/language.js';
 
 // Runs `callback` whenever the page might be showing old data:
