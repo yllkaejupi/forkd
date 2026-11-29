@@ -91,25 +91,29 @@ export const en = {
             title: "A little taste of winter.",
             description: "Slow-cooked stews, warm bakes and cozy comfort food for the coldest days of the year.",
             imageAlt: "A warm winter dish",
-            recipesTitle: "Winter Recipes"
+            recipesTitle: "Winter Recipes",
+            backLink: "Back to Winter Recipes"
         },
         spring: {
             title: "A little taste of spring.",
             description: "Fresh greens, bright lemon and the first tender vegetables of the year, light and full of life.",
             imageAlt: "A fresh spring dish",
-            recipesTitle: "Spring Recipes"
+            recipesTitle: "Spring Recipes",
+            backLink: "Back to Spring Recipes"
         },
         summer: {
             title: "A little taste of summer.",
             description: "Cool salads, easy sandwiches and frozen treats for long, sunny days.",
             imageAlt: "A fresh summer dish",
-            recipesTitle: "Summer Recipes"
+            recipesTitle: "Summer Recipes",
+            backLink: "Back to Summer Recipes"
         },
         autumn: {
             title: "A little taste of autumn.",
             description: "Rich flavors, dishes full of warmth and the best of the season. Discover recipes that make these days a little more delicious.",
             imageAlt: "Warm roasted pumpkin soup with fresh herbs",
-            recipesTitle: "Autumn Recipes"
+            recipesTitle: "Autumn Recipes",
+            backLink: "Back to Autumn Recipes"
         }
     },
 
